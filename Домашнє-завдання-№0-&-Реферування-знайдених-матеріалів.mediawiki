@@ -24,3 +24,7 @@ https://medium.com/@dipamhazra1999/data-analysis-process-78c972233480
 
 Коротко про автора, Dipam Hazra є інтузіастом в Machine Learning, 
 а також дуже швидко вивчає і вдосконалюється в Data Science і в Data Analysis.
+----
+=== Стаття №2: "Should I go to brunch? An interactive tool for COVID-19 curve flattening" ===
+----
+=== Стаття №3: "Why you sometimes need to break the rules in data viz" ===
